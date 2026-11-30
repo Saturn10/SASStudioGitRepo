@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-30T03:55:29.454174Z",
+  "_captured_run_id": "r_f387ebe58e624d0480696e0f0a26af48",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Option OBS changed to 100",
+    "WORK.COSIMO4 has 100 observations and 15 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

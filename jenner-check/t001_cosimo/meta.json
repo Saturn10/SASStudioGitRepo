@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cosimo",
+  "source_file": "cosimo.sas",
+  "source_blob_sha": "ae5c1504ce4b3712871cf88197777463d37b2a86",
+  "source_commit": "86107a5b3de1b385853b461f280d0cdc9b4bf64e",
+  "notes": "Four DATA steps copying sashelp.cars; run unmodified, autoexec only caps obs."
+}
