@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_datastep",
+  "source_file": "datastep.sas",
+  "source_blob_sha": "b9e17eaec8ac74bb489c541dbbaecffd5c14e293",
+  "source_commit": "86107a5b3de1b385853b461f280d0cdc9b4bf64e",
+  "notes": "Two DATA steps copying sashelp.class; run unmodified."
+}
